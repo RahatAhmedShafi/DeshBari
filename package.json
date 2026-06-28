@@ -1,0 +1,25 @@
+{
+  "name": "deshbari-remittance-tracker",
+  "version": "1.0.0",
+  "description": "DeshBari (দেশবাড়ি) - A premium, mobile-first Remittance & Family Expense Tracker using HTML, CSS, and vanilla JS.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server ./ -p 5173 -c-1",
+    "start": "npx http-server ./ -c-1"
+  },
+  "keywords": [
+    "remittance",
+    "tracker",
+    "finance",
+    "family-expense",
+    "bangladesh",
+    "chartjs",
+    "localstorage"
+  ],
+  "author": "DeshBari Team",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
