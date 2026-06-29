@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+    <defs>
+        <!-- Deep forest-to-jade green gradient representing the Bangladesh flag background -->
+        <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#005A43" />
+            <stop offset="100%" stop-color="#059669" />
+        </linearGradient>
+        <!-- Crimson-to-deep red gradient representing the flag's red disc -->
+        <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#F42A41" />
+            <stop offset="100%" stop-color="#E11D48" />
+        </linearGradient>
+    </defs>
+    
+    <!-- Outer green squircle base -->
+    <rect width="512" height="512" rx="128" fill="url(#greenGrad)" />
+    
+    <!-- Central red disc -->
+    <circle cx="256" cy="256" r="148" fill="url(#redGrad)" />
+    
+    <!-- White house icon in the very center (Bari) -->
+    <g transform="translate(172, 172) scale(7)" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+    </g>
+</svg>
